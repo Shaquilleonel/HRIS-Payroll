@@ -1,4 +1,4 @@
-# Human Resource Information System (HRIS) Payroll System
+# Human Resource Information System (HRIS) Payroll computation
 
 - CASTILLO
 - GOMEZ
