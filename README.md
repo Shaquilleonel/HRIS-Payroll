@@ -31,7 +31,7 @@ DatabaseInitializer creates the tables and PayrollSeeder.java populates them.
 
 Each payroll record contains an employee's number, last and first names, job title, pay basis (Monthly or Hourly), hours worked, and days absent.
 
-### 5. Pay Rates
+## 5. Pay Rates
 
 | Position   | Monthly Salary | Hourly Rate |
 |------------|----------------|-------------|
@@ -41,7 +41,7 @@ Each payroll record contains an employee's number, last and first names, job tit
 | IT Staff   | 22,000         | 120         |
 | Clerk      | 15,000         | 75          |
 
-### 6. Calculations
+## 6. Calculations
 
 For full-time monthly employees, who work 176 hours in a month (22 days x 8 hours):
 
